@@ -4,10 +4,10 @@ import { FormEvent, useState } from 'react';
 import { ArrowRight, CalendarDays, Check, ChevronDown, Clock3, HeartHandshake, Menu, Phone, Stethoscope, X } from 'lucide-react';
 
 const photos = {
-  sign: '/Screenshot_20261215-133309_1.png',
-  lounge: '/Screenshot_20261215-133307_1.png',
-  reception: '/Screenshot_20261215-133318_2.png',
-  treatment: '/Screenshot_20261215-133304_1.png',
+  sign: '/rawclass-logo.svg',
+  lounge: '/clinic-space.svg',
+  reception: '/clinic-space.svg',
+  treatment: '/clinic-treatment.svg',
 };
 
 const services = [
